@@ -1,0 +1,173 @@
+/* ── Reset & Variables ────────────────────── */
+:root {
+  --dourado: #d1a648;
+  --preto: #000000;
+  --branco: #FFFFFF;
+  --cinza: #a15883;
+  --cinza-medio: rgba(189, 180, 180, 0.541);
+  --radius: 8px;
+  --transition: .3s ease;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--cinza);
+  /*cor de todo o fundo do site*/
+  text-decoration: none;
+  /*tira todoas as linhas abaixo de textos e links*/
+  font-family: "Edu VIC WA NT Hand", cursive;
+  font-weight: 500;
+}
+
+/*-------------------------inicio logo e menu-------------------------*/
+.titulo-menu {
+  display: flex;
+  /*caixa flexivel*/
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  /*quando os itens chegam ao fim da tela eles quebram para baixo*/
+  gap: 20px;
+  /*espaço entre os itens*/
+  padding: 20px clamp(15px, 4vw, 40px);
+  /*espaço interno do item e as escalas a obedecer em varias telas*/
+  border-bottom: 1px solid black;
+  /*uma linha abaixo do titulo*/
+}
+
+.logo {
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  /*tag de escala, para obedecer varias telas*/
+  color: var(--dourado);
+}
+
+.logo span {
+  color: var(--dourado);
+  /*cor da logo*/
+}
+
+.main-nav {
+  display: flex;
+  /*caixa flexivel*/
+  align-items: center;
+  /*alinha os itens ao centro verticalmente*/
+  justify-content: center;
+  /*alinha os itens ao centro hotizontalmente*/
+  flex-wrap: wrap;
+  /*quando os itens chegam ao fim da tela eles quebram para baixo*/
+  gap: 12px;
+  /*espaço entre os itens*/
+}
+
+.main-nav a {
+  color: var(--dourado);
+  /*cor do texto*/
+  border: 1px solid rgba(0, 0, 0, 0.349);
+  box-shadow: 1px 3px 3px rgba(0, 0, 0, 0.541);
+  /*borda de 1px solida e preta*/
+  border-radius: 30px;
+  /*bordas arredondadas*/
+  padding: 0 20px;
+  /*espaço interdo em todos os lados*/
+  font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+  /*a fonte se adapta a tela*/
+  transition: background-color 0.3s ease, color 0.3s ease;
+  /*transição suave para o hover com times de 3sec*/
+  white-space: nowrap;
+  /*controla como os espaços em branco e as quebras de linha*/
+}
+
+.main-nav a:hover {
+  background-color: var(--cinza-medio);
+  /*a cor de fundo quando o mouse estiver em cima*/
+  color: var(--preto);
+  /*a cor da letra*/
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+  .titulo-menu {
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    /*aqui quando a tela for 768 ou menos ela aplicara o modo coluna nos itens e centralizara*/
+  }
+
+  .main-nav {
+    gap: 10px;
+  }
+}
+
+/* CELULARES */
+@media (max-width: 480px) {
+  .titulo-menu {
+    padding: 15px 10px;
+    /*texto irá diminuir*/
+  }
+
+  .logo {
+    text-align: center;
+    /*texto irá se alinhar*/
+  }
+
+  .main-nav {
+    width: 100%;
+    /*irá usar 100% da largura da tela*/
+    gap: 8px;
+  }
+
+  .main-nav a {
+    padding: 7px 12px;
+    /*os espaços internos iram diminuir*/
+    font-size: 0.85rem;
+    /*a fonte irá se adaptar*/
+  }
+}
+
+/*-------------------------fim logo e menu-------------------------*/
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+
+.hero-content {
+  display: flex;
+  /*caixa flexivel*/
+  flex-direction: column;
+  /*os itens ficaram em coluna*/
+  align-items: center;
+  /*os itens ficaram ao centro*/
+  gap: 20px;
+  /*espaço entre os itens*/
+  text-align: center;
+  /*os textos ficaram ao centro*/
+  color: var(--dourado);
+}
+
+.btn {
+  border: 1px solid black;
+  padding: 8px clamp(15px, 4vw, 40px);
+  /*espaços internos adaptáveis*/
+  border-radius: 20px;
+  /*bordas dp bptão arredondadas*/
+  box-shadow: 1px 3px 3px rgba(0, 0, 0, 0.541);
+  /*sombra do botão*/
+  color: #000000;
+  /*cor da letra*/
+  background-color: var(--dourado);
+  /*cor do botão*/
+}
+
+.btn:hover {
+  background-color: var(--cinza-medio);
+  /*o botão muda de cor*/
+}
+
+/*-------------------------fim da hero-------------------------*/
