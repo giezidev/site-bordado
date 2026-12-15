@@ -3,7 +3,7 @@
   --dourado: #d1a648;
   --preto: #000000;
   --branco: #FFFFFF;
-  --cinza: #a15883;
+  --cinza: #be488d;
   --cinza-medio: rgba(228, 228, 228, 0.76);
   --radius: 8px;
   --transition: .3s ease;
@@ -24,6 +24,21 @@
 }
 
 /*-------------------------inicio logo e menu-------------------------*/
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: var(--cor-fundo);
+}
+
+body {
+  padding-top: 5%;
+}
+
+
 .titulo-menu {
   display: flex;
   /*caixa flexivel*/
@@ -37,6 +52,27 @@
   /*espaço interno do item e as escalas a obedecer em varias telas*/
   border-bottom: 1px solid black;
   /*uma linha abaixo do titulo*/
+}
+
+@media (max-width: 768px) {
+
+  /*configuração para rosponsividade em celulares*/
+  .titulo-menu {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  body {
+    padding-top: 130px;
+  }
 }
 
 .logo {
@@ -67,12 +103,12 @@
 .main-nav a {
   color: var(--dourado);
   /*cor do texto*/
-  border: 1px solid rgba(0, 0, 0, 0.349);
+  border: 1px solid var(--preto);
   box-shadow: 1px 3px 3px rgba(0, 0, 0, 0.541);
   /*borda de 1px solida e preta*/
-  border-radius: 30px;
+  border-radius: 10px;
   /*bordas arredondadas*/
-  padding: 0 20px;
+  padding: 2px 25px;
   /*espaço interdo em todos os lados*/
   font-size: clamp(0.85rem, 1.5vw, 1.1rem);
   /*a fonte se adapta a tela*/
@@ -80,6 +116,8 @@
   /*transição suave para o hover com times de 3sec*/
   white-space: nowrap;
   /*controla como os espaços em branco e as quebras de linha*/
+  text-shadow: 2px 2px 5px var(--preto);
+  /*sombra no texto*/
 }
 
 .main-nav a:hover {
@@ -129,7 +167,7 @@
   }
 }
 
-/*-------------------------fim logo e menu-------------------------*/
+/*-------------------------inicio da hero-------------------------*/
 
 .hero {
   display: flex;
@@ -152,24 +190,30 @@
 
 .hero-content h1 {
   text-shadow: 2px 2px 5px var(--preto);
+  /*sombra no texto*/
 }
 
 .hero-content p {
   text-shadow: 2px 2px 5px var(--preto);
+  /*sombra no texto*/
 }
 
-/*-------------------------fim da hero-------------------------*/
+/*-------------------------inicio dos cards-------------------------*/
 
 .section-header {
   display: flex;
   justify-content: center;
+  /*alinhar o texto ao centro horizontalmente*/
   margin-top: 3%;
+  /*distancia do conteúdo apenas na parte de cima*/
   color: var(--dourado);
 }
 
 .section-tag {
   font-size: 2.5rem;
+  /*tamanho da fonte*/
   text-shadow: 2px 2px 5px var(--preto);
+  /*sombra no texto*/
 }
 
 .gallery-grid {
@@ -187,7 +231,7 @@
   flex-direction: column;
   width: 100%;
   min-width: 0;
-  border-radius: 15px;
+  border-radius: 10px;
   overflow: hidden;
   border: 1px solid var(--preto);
   box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.541);
@@ -208,12 +252,12 @@
 }
 
 .card-body {
-  padding: 20px;
+  padding: 15px;
+  color: var(--preto);
 }
 
 .btn-car {
   cursor: pointer;
-  margin-top: 20px;
   border: none;
   background-color: var(--dourado);
   padding: 10px;
@@ -222,4 +266,43 @@
 
 .btn-car:hover {
   background-color: var(--cinza-medio);
+}
+
+/*-------------------------inicio das categorias-------------------------*/
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.cat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  padding: 20px;
+  min-width: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--preto);
+  box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.541);
+  background-color: var(--dourado);
+}
+
+.cat-card p {
+  background-color: var(--dourado);
+  color: var(--preto);
+}
+
+.cat-card h3 {
+  color: var(--preto);
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--preto);
+  background-color: var(--dourado);
 }
