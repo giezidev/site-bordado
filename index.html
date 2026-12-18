@@ -15,6 +15,7 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
@@ -53,7 +54,7 @@
   <section id="galeria" class="section-galeria">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-tag">Galeria de Peças</h2>
+        <h2 class="galeria-site">Galeria de Peças</h2>
       </div>
 
       <div class="gallery-grid">
@@ -158,10 +159,10 @@
   </section>
 
   <!-- ═══════════ CATEGORIAS ═══════════ -->
-  <section id="categorias" class="section categorias">
+  <section id="categorias" class="section-categorias">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Categorias de Bordado</span>
+        <span class="categoria-site">Categorias de Bordado</span>
       </div>
 
       <div class="cat-grid">
@@ -204,75 +205,62 @@
     </div>
   </section>
 
-  <!-- ═══════════ SOBRE ═══════════ -->
-  <section id="sobre" class="section sobre">
-    <div class="container sobre-inner">
-      <div class="sobre-text">
-        <span class="section-tag">Nossa História</span>
-        <h2>Sobre o Atelier</h2>
-        <div class="ornament ornament-left"></div>
-        <p>O <strong>Atelier do Bordado</strong> nasceu do amor pelas artes manuais e pela tradição do bordado
-          brasileiro. Desde 2015, transformamos linhas e tecidos em peças que encantam e emocionam.</p>
-        <p>Cada criação é feita à mão com carinho, usando materiais de alta qualidade — linhas de algodão mercerizado,
-          fitas de seda pura e tecidos nobres. Acreditamos que o bordado é mais do que artesanato: é uma forma de
-          expressão, memória e afeto.</p>
-        <p>Trabalhamos com encomendas personalizadas, cursos presenciais e online, além de kits completos para quem
-          deseja começar sua própria jornada no bordado.</p>
-        <div class="sobre-stats">
-          <div class="stat">
-            <span class="stat-number">500+</span>
-            <span class="stat-label">Peças criadas</span>
-          </div>
-          <div class="stat">
-            <span class="stat-number">11</span>
-            <span class="stat-label">Anos de experiência</span>
-          </div>
-          <div class="stat">
-            <span class="stat-number">1.200+</span>
-            <span class="stat-label">Alunos formados</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ═══════════ CONTATO ═══════════ -->
-  <section id="contato" class="section contato">
-    <div class="container">
+
+
+  <section id="contato" class="contato">
+    <div class="container-ctt">
+
       <div class="section-header">
-        <span class="section-tag">Fale Conosco</span>
-        <h2>Entre em Contato</h2>
-        <div class="ornament"></div>
+        <p>
+          Ficou interessado em nossos bordados? Estamos prontos para atender você!
+        </p>
+        <span class="contatos-site">Fale Conosco</span>
       </div>
 
-      <form class="contact-form" action="#" method="post">
-        <div class="form-group">
-          <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
-        </div>
-        <div class="form-group">
-          <label for="email">E-mail</label>
-          <input type="email" id="email" name="email" placeholder="seu@email.com" required>
-        </div>
-        <div class="form-group form-full">
-          <label for="mensagem">Mensagem</label>
-          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-nos como podemos ajudar…"
-            required></textarea>
-        </div>
-        <div class="form-full">
-          <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
-        </div>
-      </form>
+      <div class="contato-cards">
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/5598999999999" target="_blank" rel="noopener noreferrer" class="contato-card whatsapp">
+
+          <img src="img/whatsapp.png" alt="WhatsApp">
+
+          <h3>WhatsApp</h3>
+          <p>Converse conosco e solicite seu orçamento.</p>
+          <span>Fale pelo WhatsApp →</span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/seuinstagram" target="_blank" rel="noopener noreferrer"
+          class="contato-card instagram">
+
+          <img src="img/instagram.png" alt="Instagram">
+
+          <h3>Instagram</h3>
+          <p>Acompanhe nossos trabalhos e novidades.</p>
+          <span>Visite nosso Instagram →</span>
+        </a>
+
+        <!-- E-mail -->
+        <a href="mailto:seuemail@gmail.com" class="contato-card email">
+
+          <img src="img/gmail.png" alt="E-mail">
+
+          <h3>E-mail</h3>
+          <p>Envie sua mensagem ou tire suas dúvidas.</p>
+          <span>Enviar e-mail →</span>
+        </a>
+
+      </div>
     </div>
   </section>
+
 
   <!-- ═══════════ FOOTER ═══════════ -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <span class="logo-text">Atelier do Bordado</span>
-      </div>
-      <div class="footer-social">
       </div>
       <div class="footer-copy">
         <p>© 2026 Atelier do Bordado. Todos os direitos reservados.</p>
